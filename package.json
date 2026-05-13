@@ -1,0 +1,13 @@
+{
+  "name": "crossword-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "watch": "node --watch index.js",
+    "render": "pnpm install && pnpm start"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
